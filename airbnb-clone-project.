@@ -1,0 +1,87 @@
+# Airbnb Clone Project
+
+A full-stack clone of AirBnB. Users can browse listings, view property details, and complete bookings.
+
+---
+
+## UI/UX Design Planning
+
+### Design Goals
+- Easy booking flow
+- Consistent look
+- Fast loading
+- Mobile friendly
+
+### Key Features
+- Search & filtering
+- Detailed property page
+- Secure checkout
+- User login/signup
+
+### Primary Pages
+
+| Page | Description |
+| --- | --- |
+| Property Listing View | Grid of properties with filters |
+| Listing Detailed View | Full details with images + booking form |
+| Simple Checkout View | Payment, summary & confirmation |
+
+### Importance of User-Friendly Design
+A smooth design makes booking simple, increases trust, and improves customer satisfaction.
+
+---
+
+## Figma Design Specs
+
+**Colors**
+- Primary: `#FF5A5F`
+- Secondary: `#008489`
+- Background: `#FFFFFF`
+- Text: `#222222`
+- Secondary Text: `#717171`
+
+**Typography**
+- Main: Circular, Medium, 16px  
+- Headings: Circular, Bold, 24–32px  
+- Secondary: Circular, Book, 14px  
+
+*Why this matters:* Clear design rules keep the app consistent and easier to build.
+
+---
+
+## Project Roles and Responsibilities
+
+| Role | Responsibilities |
+| --- | --- |
+| Project Manager | Keeps project on track |
+| Frontend Developer | Builds the UI |
+| Backend Developer | Creates APIs & database |
+| Designer | Prepares mockups in Figma |
+| QA/Testers | Test features & report bugs |
+| DevOps | Handles deployment |
+| Product Owner | Defines features & priorities |
+| Scrum Master | Helps with Agile process |
+
+*(If solo, write “All done by me”)*
+
+---
+
+## UI Component Patterns
+
+**Navbar**
+- Logo, search bar, user menu  
+- Works on mobile
+
+**Property Card**
+- Image, price, location, rating  
+- Favorite button  
+
+**Footer**
+- Links, info, social icons  
+
+---
+
+## Tech Stack
+- Frontend: HTML, CSS, JS (React)
+- Version Control: Git + GitHub
+- Design: Figma
